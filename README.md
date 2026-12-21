@@ -1,6 +1,6 @@
-# Elementallis 1.0.22 · 简体中文试玩补丁 r32
+# Elementallis 1.0.22 · 简体中文试玩补丁 r33
 
-**[下载中文补丁 ZIP](https://github.com/TianGetsuKin/elementallis-zh/releases/download/r32/Elementallis_zh_Build27165062_r32.zip)**　Steam Windows 版 · 1.0.22 · Build 27165062
+**[下载中文补丁 ZIP](https://github.com/TianGetsuKin/elementallis-zh/releases/download/r33/Elementallis_zh_Build27165062_r33.zip)**　Steam Windows 版 · 1.0.22 · Build 27165062
 
 ## 安装
 
@@ -19,14 +19,20 @@
 **怎么还原？**  
 移走 Elementallis_Data/Managed/Elementallis.Chinese.dll，再恢复备份或验证完整性。
 
-## 本版内容
+## 本次更新
 
-新增简体中文，保留原有语言，修订了开场对白、调查提示和人物称呼。
+统一了生命之心的叫法，调整了道具说明、操作提示和部分对白。
 
-从 English 切换为简体中文，检查操作设置和存档选择页。未进入剧情。部分图片、按钮和手柄提示可能保留英文。
+## 汉化范围
 
-[反馈问题](https://github.com/TianGetsuKin/elementallis-zh/issues)　请附游戏版本、出问题的场景和截图。
+新增简体中文，可切回游戏原有语言。
 
-免费汉化，翻译与校对有 AI 参与。仅抽测 Windows 版，未通关。
+部分图片、按钮和手柄提示可能保留英文。
 
-[Steam Patch 1.0.22 · 2026-12-05](https://store.steampowered.com/news/app/1304280/view/719049336226318011) · [校验值](https://github.com/TianGetsuKin/elementallis-zh/releases/download/r32/SHA256SUMS.txt)
+本版已在独立副本验证安装和还原，尚未进游戏试玩。上版在 Windows 抽查了语言切换、操作设置和存档选择页。
+
+[反馈问题](https://github.com/TianGetsuKin/elementallis-zh/issues)　请附游戏版本、所在场景和截图。
+
+免费汉化，翻译与校对有 AI 参与。
+
+[Steam Patch 1.0.22 · 2026-12-05](https://store.steampowered.com/news/app/1304280/view/719049336226318011) · [校验值](https://github.com/TianGetsuKin/elementallis-zh/releases/download/r33/SHA256SUMS.txt)
