@@ -1,30 +1,45 @@
-# Elementallis · 简体中文试玩补丁 r32
+# Elementallis 1.0.22 · 简体中文试玩补丁 r32
 
-新增简体中文选项，保留游戏原有的语言。包含剧情、菜单、操作说明和部分界面文字。这次适配新版，调整了开场对白、调查提示和部分称呼。
+**[下载中文补丁 ZIP](https://github.com/TianGetsuKin/elementallis-zh/releases/download/r32/Elementallis_zh_Build27165062_r32.zip)**　[Steam Windows 版](https://store.steampowered.com/app/1304280/) · 1.0.22 · Build 27165062 · 汉化 r32
 
-请下载下表里的 ZIP。适用 Steam Windows 版，安装前请在游戏的「属性 → 更新」里核对 Build ID。
+新增简体中文，保留原来的语言。已译剧情、菜单和操作说明，调整了开场对白、调查提示和人物称呼。
 
-| 游戏 | Steam Build | 中文补丁 |
-| --- | --- | --- |
-| [Elementallis](https://store.steampowered.com/app/1304280/) | 27165062 | [下载 ZIP](https://github.com/TianGetsuKin/elementallis-zh/releases/download/r32/Elementallis_zh_Build27165062_r32.zip) |
+## 怎么安装
 
-### 怎么安装
+请下载上面的 ZIP，跳过 Source code。备份请放在游戏目录外。
 
-1. 先退出游戏。右键 Steam 库里的游戏，选「管理 → 浏览本地文件」。
-2. 解压下载的 ZIP。按里面的「先读我.txt」备份将被覆盖的文件，备份放在游戏文件夹外。
-3. 将「覆盖到游戏目录」**里面的内容**复制到游戏根目录，合并文件夹并覆盖同名文件。
-4. 在游戏设置的语言列表里选择「简体中文」。想看原文时可以切回 English。
+1. 退出游戏，备份存档。在 Steam 库右键游戏，点「属性 → 更新」核对 Build ID。
+2. 选「管理 → 浏览本地文件」，打开能看到 `Elementallis.exe` 的目录。备份 `Elementallis_Data` 里与补丁同名的文件。
+3. 解压 ZIP，将「覆盖到游戏目录」**里面的内容**复制到这里，合并文件夹并替换同名文件。
+4. 启动游戏，在设置里选中 Language，按回车进入选择，用 A、D 切到「简体中文」，再按回车确认。可随时切回 English。
 
-### 试玩前请看
+## 常见问题
 
-旧版用户请先移出 Elementallis_Data/Managed/Elementallis.Chinese.dll，再用 Steam 验证文件完整性，然后安装新版。图片里的文字和个别手柄提示可能仍是英文。中文字体的授权与署名在包内「许可」文件夹。
+**语言列表里没有简体中文？**  
+检查 `Elementallis_Data/Managed` 下的两个 DLL 和 `StreamingAssets` 里的资源是否一起装好。旧版补丁请先移除。
 
-这是玩家制作的免费补丁，翻译和校对有 AI 参与。已核对归档内容并在隔离副本里试过安装和还原。本次没有在 Windows 或 Steam Deck 上实机通关，长句换行、菜单显示和实际触发还需要大家帮忙看看。
+**能接着玩旧存档吗？**  
+此次检查到了存档选择页，尚未读入旧档。请先备份存档。
 
-遇到错译、卡关或显示不全，欢迎[在这里反馈](https://github.com/TianGetsuKin/elementallis-zh/issues)。带上游戏名、版本和出问题的画面，能更快找到原句。
+**装过旧补丁，或游戏更新了怎么办？**  
+装过旧版请先移走 `Elementallis.Chinese.dll`，再验证原版文件。游戏已更新，请移走补丁新增文件，用 Steam 验证游戏文件完整性。Build 不同请等适配，别把旧备份盖回去。
 
-### 想换回原版
+**怎么还原？**  
+退出游戏。移走补丁新增的 `Elementallis_Data/Managed/Elementallis.Chinese.dll`，再放回备份的文件或用 Steam 验证完整性。
 
-退出游戏，按「先读我.txt」移除本次新增的文件，放回备份。若游戏已经更新，清理新增文件后用 Steam 验证完整性，保留新版文件。升级补丁前也请先还原。
+**有错译或文字显示不全？**  
+欢迎[在这里反馈](https://github.com/TianGetsuKin/elementallis-zh/issues)。请附上游戏版本、出问题的地点或菜单，最好带一张截图。
 
-[文件校验值](https://github.com/TianGetsuKin/elementallis-zh/releases/download/r32/SHA256SUMS.txt)
+## 实测和已知问题
+
+- 从 English 切换为简体中文，检查操作设置和存档选择页。未进入剧情。
+
+部分图片、按钮和手柄提示可能保留英文。
+
+2026 年 12 月 21 日在 Windows 上完成以上抽测。尚未通关，也未测试 Steam Deck。
+
+### 官方更新公告
+
+[Steam Patch 1.0.22](https://store.steampowered.com/news/app/1304280/view/719049336226318011)（2026-12-05）
+
+免费同人汉化，翻译与校对有 AI 参与。字体许可随包附上。　[文件校验值](https://github.com/TianGetsuKin/elementallis-zh/releases/download/r32/SHA256SUMS.txt)
